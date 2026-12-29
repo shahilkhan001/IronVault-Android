@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ Light mode system splash screen -->
+    <style name="Theme.MyApplication" parent="android:Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowBackground">@color/porcelain_bg</item>
+        <item name="android:statusBarColor">@color/porcelain_bg</item>
+        <item name="android:navigationBarColor">@color/porcelain_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowSplashScreenBackground">@color/porcelain_bg</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/launcher_icon_bg</item>
+    </style>
+</resources>

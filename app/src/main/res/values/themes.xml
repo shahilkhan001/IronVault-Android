@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_bg">#101622</color>
+    <color name="porcelain_bg">#F1F5FA</color>
+    <color name="launcher_icon_bg">#0E162B</color>
+
+    <!-- Light mode default startup theme -->
+    <style name="Theme.MyApplication" parent="android:Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowBackground">@color/porcelain_bg</item>
+        <item name="android:statusBarColor">@color/porcelain_bg</item>
+        <item name="android:navigationBarColor">@color/porcelain_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
